@@ -1,3 +1,7 @@
+Empty lines caused by empty arguments get ignored. So any lines you manually put into the profile files, will stay, but if that's your only argument on a line, then you won't have an empty line.
+
+### A list of all available arguments
+
 **Variable**|**Description**|**conditional**
 -----:|-----|:-----:
  | | 
