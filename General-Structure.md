@@ -24,4 +24,8 @@ The general structure is:
 
 The flags (`Foreground`, `Background`, `LineSpacing`, and `TargetReach`) are all optional, but must go above any section or any other texts. The defaults are in the example above.
 
+
+
+
+
 You also only need to put the sections you're going to have stuff in. If you only need info in one section, then only have that section. If you only want info on the top left, then the section header is optional as well.
