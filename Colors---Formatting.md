@@ -2,7 +2,7 @@ There's 2 ways to add color to your HUD: Minecraft/Bukkit color codes, and custo
 
 ### Minecraft/Bukkit Color Codes
 
-You can find information about Minecraft Color Codes, and a list of all available ones, [here](https://minecraft.gamepedia.com/Formatting_codes). The Bukkit variant is the same but replaces the `§` with `&`. This was done, because you can't type the § into minecraft itself, so servers started using `&` instead.
+You can find information about Minecraft Color Codes, and a list of all available ones, [on the Minecraft Wiki](https://minecraft.gamepedia.com/Formatting_codes). The Bukkit variant is the same but replaces the `§` with `&`. This was done, because you can't type the § into minecraft itself, so servers started using `&` instead.
 
 **Example:**
 `&a{fps}&r fps` creates ![](https://imgur.com/QoXKMrL.png)
