@@ -1,5 +1,7 @@
 There's 2 ways to add color to your HUD: Minecraft/Bukkit color codes, and custom hex codes.
 
+**Note:** `§r`/`&r` resets to white unless their was a custom hex code on the line. If there is, it'll reset to the last custom hex code.
+
 ### Minecraft/Bukkit Color Codes
 
 You can find information about Minecraft Color Codes, and a list of all available ones, [on the Minecraft Wiki](https://minecraft.gamepedia.com/Formatting_codes). The Bukkit variant is the same but replaces the `§` with `&`. This was done, because you can't type the § into minecraft itself, so servers started using `&` instead.
@@ -13,6 +15,3 @@ Custom hex colors can be done with the following syntax: `&{#FF00FF00}` and it's
 
 **Example:**
 `&{FF98FB98}{fps}&r fps` creates //To Be Added, need to fix a bug
-
-
-**Note:** `§r`/`&r` resets to white unless their was a custom hex code on the line. If there is, it'll reset to the last custom hex code.
