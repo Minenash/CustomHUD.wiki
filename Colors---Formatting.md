@@ -13,3 +13,6 @@ Custom hex colors can be done with the following syntax: `&{#FF00FF00}` and it's
 
 **Example:**
 `&{FF98FB98}{fps}&r fps` creates //To Be Added, need to fix a bug
+
+
+**Note:** `§r`/`&r` resets to white unless their was a custom hex code on the line. If there is, it'll reset to the last custom hex code.
