@@ -11,7 +11,7 @@ You can find information about Minecraft Color Codes, and a list of all availabl
 
 ### Custom Hex Codes
 
-Custom hex colors can be done with the following syntax: `&{#FF00FF00}` and it's format is argb (alpha, red, blue, green), so the first two hexadecimal digits are the alpha, the next two are the red, and so on. The `#` is optional and can also be replaced with `0x`
+Custom hex colors can be done with the following syntax: `&{#FF00FF00}` and it's format is argb (alpha, red, blue, green), so the first two hexadecimal digits are the alpha, the next two are the red, and so on. The `#` is optional and can also be replaced with `0x`.
 
 **Example:**
 `&{FF98FB98}{fps}&f fps` creates ![](https://imgur.com/0dPBenX.png)
