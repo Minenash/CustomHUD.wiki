@@ -31,7 +31,9 @@ Empty lines caused by empty arguments get ignored. So any lines you manually put
 {p} / {particles}|Number of particles visable or loaded (not sure)|no
 {dimension}|The dimention the player is in. Ex: “Overworld”, “The Nether”, "The End"|no
 {dimension\_id}|The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the\_nether”|no
+{overworld}|If the player is in the overworld. Mainly added to go along with {nether}|yes
 {nether}|If the player is in the nether. Mainly added for {nether\_x} and {nether\_z}|yes
+{end}|If the player is in the end Mainly added to go along with {nether}|yes
 {fc} / {force\_loaded\_chunks}|Number of forced loaded chunks|no
 {x}|The player’s x coordinate, Ex: 320.153|no
 {y}|The player’s y coordinate, Ex: 80.459|no
@@ -96,6 +98,11 @@ Empty lines caused by empty arguments get ignored. So any lines you manually put
 {display\_width}|Minecraft’s windows width|no
 {display\_height}|Minecraft’s windows height|no
 {mods}|The amount of mods installed|no
+{ping}|The ping to the server|yes
+{address}|The address (as written in the address field) of the server|yes
+{velocity_xz}| Horizontal (XZ) velocity in blocks per second|no
+{velocity_y}| Vertical (Y) velocity in blocks per second|no
+{velocity_xyz}| Total (XYZ) velocity in blocks per second|no
 {hour} / {hour12}|In Minecraft’s time scale|no
 {hour24}|In Minecraft’s time scale|no
 {minute}|In Minecraft’s time scale|no
