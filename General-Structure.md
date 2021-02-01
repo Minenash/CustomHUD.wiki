@@ -20,7 +20,7 @@ The general structure is:
 
 
 ==Section:BottomRight==
-//Whatever you want to show in the bottom left corner
+//Whatever you want to show in the bottom right corner
 ```
 
 The flags (`Foreground`, `Background`, `LineSpacing`, `Scale`, and `TargetRange`) are all optional, but must go above any section or any other texts. The defaults are in the example above.
