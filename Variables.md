@@ -103,6 +103,9 @@ Empty lines caused by empty arguments get ignored. So any lines you manually put
 {velocity_xz}| Horizontal (XZ) velocity in blocks per second|no
 {velocity_y}| Vertical (Y) velocity in blocks per second|no
 {velocity_xyz}| Total (XYZ) velocity in blocks per second|no
+{velocity_xz_kmh}| Horizontal (XZ) velocity in kilometers per hour (km/h)|no
+{velocity_y_kmh}| Vertical (Y) velocity in kilometers per hour (km/h)|no
+{velocity_xyz_kmh}| Total (XYZ) velocity in kilometers per hour (km/h)|no
 {hour} / {hour12}|In Minecraft’s time scale|no
 {hour24}|In Minecraft’s time scale|no
 {minute}|In Minecraft’s time scale|no
