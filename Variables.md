@@ -15,7 +15,7 @@ Empty lines caused by empty arguments get ignored. So any lines you manually put
 {clouds}|Cloud Quality (Off, Fast, Fancy) (If off, it displays nothing)|yes
 {biome\_blend}|The player's biome blend setting|no
 {ms\_ticks}|The time it takes for a tick on the integrated server.<br>- Only works in **singleplayer**, will be blank otherwise.|yes
-{tps}|How many ticks happen evert second on the integrated server. Maxes to 20.<br>- Only works in **singleplayer**, will be blank otherwise.|yes
+{tps}|How many ticks happen every second on the integrated server. Maxes to 20.<br>- Only works in **singleplayer**, will be blank otherwise.|yes
 {server\_brand}|"The server type. Ex: Fabric, Spigot, etc|no
 {tx} / {packets\_sent}|Number of packets sent by the client.|no
 {rx} / {packets\_received}|Number of packets received by the client.|no
