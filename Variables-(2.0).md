@@ -1,5 +1,6 @@
 1.18
-### Top Left, section 1:
+<details>
+<summary><h3>Top Left, Section 1:</h3></summary>
 
 **Line 1:**
 | Variable         | Description                                     | Number Value     | Boolean Value        | Flags          |
@@ -43,3 +44,4 @@
 |------------------------------|--------------------------------------------------|---------------------|--------------------------|-------|
 | {p} / {particles}            | Number of particles visable or loaded (not sure) | number of particles | if more than 0 particles | None  |
 | {entities_loaded}            | Total entities in the loaded area                | total entities      | if more than 0 entities  | None  |
+</details>
