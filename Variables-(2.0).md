@@ -55,7 +55,7 @@
 </details>
 
 <details>
-<summary><h3>Top Left, Section 1:</h3></summary>
+<summary><h3>Top Left, Section 2:</h3></summary>
 
 **Line 1:**
 | Variable | Description                             | Num Value    | Bool Value | Flags             |
