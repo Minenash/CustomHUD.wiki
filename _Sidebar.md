@@ -1,7 +1,7 @@
 **v2.0**
 - [Index](https://github.com/Minenash/CustomHUD/wiki)
 - [General Structure](https://github.com/Minenash/CustomHUD/wiki/General-Structure)
-- Variable
+- Variables
   - [Reference]()
   - [F3 Screen in variables](https://github.com/Minenash/CustomHUD/wiki/Variables-(2.0)) [\(Compact\)](https://github.com/Minenash/CustomHUD/wiki/Variables-(2.0)-(Compact))
 - [Conditonals](https://github.com/Minenash/CustomHUD/wiki/Conditonals)
