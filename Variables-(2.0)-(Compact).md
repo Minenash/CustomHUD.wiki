@@ -188,6 +188,11 @@
 | {oitem_dur_per} / {offhand_item_durability_percent} | Percentage of durability left of item in player's offhand | durability %        | if greater than 0    | [Precision](link) |
 | {oitem_has_dur} / {offhand_item_has_durability}     | If the item in the player's offhand can have durability   | 0 (false), 1 (true) | can have durability  | None              |
 
+</details>
+
+<details>
+<summary><h3>Variables for other mods:</h3></summary>
+
 **If Sodium is installed:**
 | Variable                       | Description                                   | Num Value         | Bool Value            | Flags |
 |--------------------------------|-----------------------------------------------|-------------------|-----------------------|-------|
@@ -205,4 +210,5 @@
 | {iris_shaderpack}              | Shaderpack file loaded                        | length of output  | length of output > 0  | None  |
 | {iris_shaderpack_profile}      | Shaderpack profile loaded                     | length of output  | length of output > 0  | None  |
 | {iris_shaderpack_changes}      | How many changes the user made to the profile | number of changes | number of changes > 0 | None  |
+
 </details>
