@@ -3,7 +3,7 @@
 <summary><h3>Top Left, Section 1:</h3></summary>
 
 |Line| Variable         | Description                                     | Number Value     | Boolean Value        | Flags          |
-|----|------------------|-------------------------------------------------|------------------|----------------------|----------------|
+|:----:|------------------:|-------------------------------------------------|:------------------:|:----------------------:|:----------------:|
 |  1 | {version}        | The minecraft version. (Ex: `1.16.2`, `20w34a`) | length of output | length of output > 0 | [String](link) |
 |  1 | {client_version} | Game Version: (probably `fabric`)               | length of output | length of output > 0 | [String](link) |
 |  1 | {modded_name}    | Client Brand Name: (probably `Fabric`)          | length of output | length of output > 0 | [String](link) |
@@ -38,7 +38,7 @@
 <summary><h3>Top Left, Section 2:</h3></summary>
 
 |Line| Variable | Description                             | Num Value    | Bool Value | Flags             |
-|----|----------|-----------------------------------------|--------------|------------|-------------------|
+|:----:|------------------:|-------------------------------------------------|:------------------:|:----------------------:|:----------------:|
 |  1 | {x}      | The player’s x coordinate, Ex: 320.153  | x coordinate | `true`     | [Precision](link) |
 |  1 | {y}      | The player’s y coordinate, Ex: 80.459   | y coordinate | `true`     | [Precision](link) |
 |  1 | {z}      | The player’s z coordinate, Ex: 1200.963 | z coordinate | `true`     | [Precision](link) |
