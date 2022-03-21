@@ -47,7 +47,7 @@
 
 ***Line 7 & 8 Not Available***
 
-Line 9:
+**Line 9:**
 | Variable                     | Description                                                                                 | Num Value        | Bool Value           | Flags          |
 |------------------------------|---------------------------------------------------------------------------------------------|------------------|----------------------|----------------|
 | {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether” | length of output | length of output > 0 | [String](link) |
