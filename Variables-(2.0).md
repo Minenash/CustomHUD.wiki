@@ -50,11 +50,12 @@
 **Line 9:**
 | Variable                     | Description                                                                                 | Num Value        | Bool Value           | Flags          |
 |------------------------------|---------------------------------------------------------------------------------------------|------------------|----------------------|----------------|
-| {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether” | length of output | length of output > 0 | [String](link) |
+| {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether”<br>- Related: [{dimension}](link) | length of output | length of output > 0 | [String](link) |
 | {fc} / {force_loaded_chunks} | Number of forced loaded chunks                                                              | number of chunks | number of chunks > 0 | None           |
 </details>
 
-
+<details>
+<summary><h3>Top Left, Section 1:</h3></summary>
 
 **Line 1:**
 | Variable | Description                             | Num Value    | Bool Value | Flags             |
@@ -98,20 +99,54 @@
 | {light_block} / {client_light_block} | The light level of where the player is that’s from blocks (reported by the client)  | light level from block | `false` if can't get info | None  |
 
 **Line 6:**
+| Variable | Description                                                                                                                                     | Num Value        | Bool Value                | Flags |
+|----------|-------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------------------|-------|
+| {chs}    | The Y coordinate of the highest non-air block at the player’s X/Z coordinate. (reported by the client)                                          | the y coordinate | `false` if can't get info | None  |
+| {chm}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material or is liquid. (reported by the client) | the y coordinate | `false` if can't get info | None  |
 
 **Line 7:**
+| Variable | Description                                                                                                                                          | Num Value        | Bool Value                | Flags |
+|----------|------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------------------|-------|
+| {shs}    | The Y coordinate of the highest non-air block at the player’s X/Z coordinate. (reported by the server)                                               | the y coordinate | `false` if can't get info | None  |
+| {shm}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material or is liquid. (reported by the server)      | the y coordinate | `false` if can't get info | None  |
+| {sho}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material. (reported by the server)                   | the y coordinate | `false` if can't get info | None  |
+| {shm}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material or is liquid. (reported by the server)      | the y coordinate | `false` if can't get info | None  |
+| {shml}   | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material and is not leaves. (reported by the server) | the y coordinate | `false` if can't get info | None  |
 
 **Line 8:**
+| Variable   | Description                                                                                                     | Num Value        | Bool Value           | Flags          |
+|------------|-----------------------------------------------------------------------------------------------------------------|------------------|----------------------|----------------|
+| {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” <br>- Related: [{biome}](link) | length of output | length of output > 0 | [String](link) |
 
 **Line 9:**
+| Variable                   | Description                                                  | Num Value                    | Bool Value | Flags             |
+|----------------------------|--------------------------------------------------------------|------------------------------|------------|-------------------|
+| {local_difficulty}         | Shows the difficulty of the chunk the player is in           | the local difficulty         | `true`     | [Precision](link) |
+| {clamped_local_difficulty} | Shows the difficulty of the chunk the player is in (clamped) | the clamped local difficulty | `true`     | [Precision](link) |
+| {day}                      | The number of in-game days the player has been in the world  | number of days               | `true`     | [Precision](link) |
 
-**Line 10:**
-
-**Line 12:**
+***Line 10 - 12 are not available***
 
 **Line 13:**
+| Variable                     | Description                                                              | Num Value              | Bool Value        | Flags |
+|------------------------------|--------------------------------------------------------------------------|------------------------|-------------------|-------|
+| {sc} / {spawn_chunks}        | The total amount of spawn chunks in the world (usually 289).             | number of spawn chunks | if greater than 0 | None  |
+| {monsters}                   | Total amount of monsters in the loaded chunks                            | number of mobs         | if greater than 0 | None  |
+| {creatures}                  | The total amount of creatures in the loaded chunks                       | number of mobs         | if greater than 0 | None  |
+| {ambient_mobs}               | The total amount of ambient mobs in the loaded chunks                    | number of mobs         | if greater than 0 | None  |
+| {water_creatures}            | The total amount of water creatures in the loaded chunks                 | number of mobs         | if greater than 0 | None  |
+| {water_ambient_mobs}         | The total amount of ambient water mobs in the loaded chunks              | number of mobs         | if greater than 0 | None  |
+| {underground_water_creature} | The total amount of underground water creature mobs in the loaded chunks | number of mobs         | if greater than 0 | None  |
+| {axolotls}                   | The total amount of axolotls in the loaded chunks                        | number of mobs         | if greater than 0 | None  |
+| {misc_mobs}                  | The total amount of miscellaneous mobs in the loaded chunks              | number of mobs         | if greater than 0 | None  |
 
 **Line 14:**
+| Variable                              | Description                                                                     | Num Value              | Bool Value        | Flags |
+|---------------------------------------|---------------------------------------------------------------------------------|------------------------|-------------------|-------|
+| {sounds} / {streaming_sounds}         | The number of streaming sounds currently playing (like breaking/placing blocks) | number of spawn chunks | if greater than 0 | None  |
+| {max_sounds} / {max_streaming_sounds} | The max amount of streaming sounds that can play at once                        | number of mobs         | if greater than 0 | None  |
+| {static_sounds}                       | The number of static sounds currently playing (ambient sounds)                  | number of mobs         | if greater than 0 | None  |
+| {max_static_sounds}                   | The max amount of static sounds that can play at once                           | number of mobs         | if greater than 0 | None  |
+| {mood}                                | How close the player is to the next mood ambience sound being played            | number of mobs         | if greater than 0 | None  |
 
-**Line 15:**
-
+</details>
