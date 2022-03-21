@@ -21,6 +21,11 @@
 |||||||
 |  4 | {chunks_rendered}            | Number of chunks being rendered                  | number of chunks    | `true`                   | None  |
 |  4 | {chunks_loaded}              | Number of chunks in the loaded area              | number of chunks    | `true`                   | None  |
+|  4 | {chunks_culling}     | If Chunk culling is on                                                              | 0 (off), 1 (on)   | if chunk culling is on | None  |
+|  4 | {render_distance}    | The player’s render distance setting                                                | render distance   | if more than 0         | None  |
+|  4 | {queued_tasks}       | Pending chunks to be batched (pC in the F3 screen)                                  | pending chunks    | if more than 0         | None  |
+|  4 | {upload_queue}       | Pending uploads to video card (pU in the F3 screen)                                 | pending upload    | if more than 0         | None  |
+|  4 | {buffer_count}       | Available buffers to use in the batching process. (aB in the F3 screen)             | available buffers | if more than 0         | None  |
 |||||||
 |  5 | {entities_rendered}          | Number of entities being rendered                | entities rendered   | if more than 0 entities  | None  |
 |  5 | {entities_loaded}            | Total entities in the loaded area                | total entities      | if more than 0 entities  | None  |
