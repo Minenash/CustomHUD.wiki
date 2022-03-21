@@ -31,6 +31,12 @@
 |------------------------------|--------------------------------------------------|---------------------|--------------------------|-------|
 | {chunks_rendered}            | Number of chunks being rendered                  | number of chunks    | `true`                   | None  |
 | {chunks_loaded}              | Number of chunks in the loaded area              | number of chunks    | `true`                   | None  |
+| {chunks_culling}     | If Chunk culling is on                                                              | 0 (off), 1 (on)   | if chunk culling is on | None  |
+| {render_distance}    | The player’s render distance setting                                                | render distance   | if more than 0         | None  |
+| {queued_tasks}       | Pending chunks to be batched (pC in the F3 screen)                                  | pending chunks    | if more than 0         | None  |
+| {upload_queue}       | Pending uploads to video card (pU in the F3 screen)                                 | pending upload    | if more than 0         | None  |
+| {buffer_count}       | Available buffers to use in the batching process. (aB in the F3 screen)             | available buffers | if more than 0         | None  |
+
 
 **Line 5:**
 | Variable                     | Description                                      | Num Value           | Bool Value               | Flags |
