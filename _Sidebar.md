@@ -5,7 +5,7 @@
   - [Reference (WIP, single table)]()
   - [F3 Screen in variables](https://github.com/Minenash/CustomHUD/wiki/Variables-as-Seen-in-the-F3-Screen) [\(Compact\)](https://github.com/Minenash/CustomHUD/wiki/Variables-as-Seen-in-the-F3-Screen-(Compact))
 - [Conditonals](https://github.com/Minenash/CustomHUD/wiki/Conditonals)
-- [Color Formatting](https://github.com/Minenash/CustomHUD/wiki/Colors---Formatting)
+- [Color Formatting](https://github.com/Minenash/CustomHUD/wiki/Colors-Formatting)
 
 ***
 
@@ -14,4 +14,4 @@
 - [General Structure](https://github.com/Minenash/CustomHUD/wiki/General-Structure-(v1.2.3))
 - [List of Variables](https://github.com/Minenash/CustomHUD/wiki/Variables-(v1.2.3))
 - [Conditonals](https://github.com/Minenash/CustomHUD/wiki/Conditonals-(v1.2.3))
-- [Color Formatting](https://github.com/Minenash/CustomHUD/wiki/Colors---Formatting)
+- [Color Formatting](https://github.com/Minenash/CustomHUD/wiki/Colors-Formatting)
