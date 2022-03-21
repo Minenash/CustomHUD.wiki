@@ -1,6 +1,6 @@
 1.18
 <details>
-<summary><h3>Top Left, Section 1:</h3></summary>
+<summary><h3>Left Side, Section 1:</h3></summary>
 
 |Line| Variable         | Description                                     | Number Value     | Boolean Value        | Flags          |
 |:----:|------------------:|-------------------------------------------------|:------------------:|:----------------------:|:----------------:|
@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary><h3>Top Left, Section 2:</h3></summary>
+<summary><h3>Left Side, Section 2:</h3></summary>
 
 |Line| Variable | Description                             | Num Value    | Bool Value | Flags             |
 |:----:|------------------:|-------------------------------------------------|:------------------:|:----------------------:|:----------------:|
