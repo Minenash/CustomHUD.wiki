@@ -194,7 +194,7 @@
 </details>
 
 <details>
-<summary><h3>Right Side, Misc:</h3></summary>
+<summary><h3>Right Side, Targets:</h3></summary>
 
 **Target Block:**
 | Variable                              | Description                                           | Num Value        | Bool Value                          | Flags          |
