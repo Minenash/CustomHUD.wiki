@@ -156,3 +156,138 @@
 | {mood}                                | How close the player is to the next mood ambience sound being played            | number of mobs         | if greater than 0 | None  |
 
 </details>
+
+<details>
+<summary><h3>Right Side, Section 1:</h3></summary>
+
+**Line 1:**
+| Variable       | Description                           | Num Value        | Bool Value           | Flags |
+|----------------|---------------------------------------|------------------|----------------------|-------|
+| {java_version} | The version of java                   | length of output | length of output > 0 | None  |
+| {java_bit}     | If the java running is 32bit or 64bit | 32 or 64         | `true`               | None  |
+
+
+**Line 2:**
+| Variable                 | Description                               | Num Value                 | Bool Value | Flags         |
+|--------------------------|-------------------------------------------|---------------------------|------------|---------------|
+| {memory_used_percentage} | Percentage of used memory to total memory | percentage of used memory | `true`     | [Precision]() |
+| {memory_used}            | Memory being used                         | memory used               | `true`     | None          |
+| {total_memory}           | Total memory minecraft has access to      | total memory              | `true`     | None          |
+
+**Line 3:**
+| Variable               | Description                             | Num Value                      | Bool Value | Flags         |
+|------------------------|-----------------------------------------|--------------------------------|------------|---------------|
+| {allocated_percentage} | Percentage of allocated to total memory | percentage of allocated memory | `true`     | [Precision]() |
+| {allocated}            | Total memory will attempt to use        | allocated memory               | `true`     | None          |
+
+**Line 5 (Shown in F3 when Sodium or Iris is installed, but the variable can be used without it):**
+| Variable   | Description                | Num Value                  | Bool Value | Flags         |
+|------------|----------------------------|----------------------------|------------|---------------|
+| {off_heap} | Memory that's off the heap | memory that's off the heap | `true`     | [Precision]() |
+
+**Line ?:**
+| Variable         | Description                 | Num Value  | Bool Value | Flags         |
+|------------------|-----------------------------|------------|------------|---------------|
+| {display_width}  | Minecraft’s windows width   | the width  | `true`     | None          |
+| {display_height} | Minecraft’s windows height  | the height | `true`     | None          |
+
+</details>
+
+<details>
+<summary><h3>Right Side, Misc:</h3></summary>
+
+**Target Block:**
+| Variable                              | Description                                           | Num Value        | Bool Value                          | Flags          |
+|---------------------------------------|-------------------------------------------------------|------------------|-------------------------------------|----------------|
+| {target_block}                        | The name of the block the player's looking at         | length of output | if the player is looking at a block | [String](link) |
+| {target_block_id}                     | The id of the block the player's looking at           | length of output | if the player is looking at a block | [String](link) |
+| {tbx} / {target_x} / {target_block_x} | The x coordinate of the block the player’s looking at | x coordinate     | if the player is looking at a block | None           |
+| {tby} / {target_y} / {target_block_y} | The y coordinate of the block the player’s looking at | y coordinate     | if the player is looking at a block | None           |
+| {tbz} / {target_z} / {target_block_z} | The z coordinate of the block the player’s looking at | z coordinate     | if the player is looking at a block | None           |
+
+**Target Fluid:**
+| Variable                 | Description                                           | Num Value        | Bool Value                          | Flags          |
+|--------------------------|-------------------------------------------------------|------------------|-------------------------------------|----------------|
+| {target_fluid}           | The name of the fluid the player's looking at         | length of output | if the player is looking at a fluid | [String](link) |
+| {target_fluid_id}        | The id of the fluid the player's looking at           | length of output | if the player is looking at a fluid | [String](link) |
+| {tfx} / {target_fluid_x} | The x coordinate of the fluid the player’s looking at | x coordinate     | if the player is looking at a fluid | None           |
+| {tfy} / {target_fluid_y} | The y coordinate of the fluid the player’s looking at | y coordinate     | if the player is looking at a fluid | None           |
+| {tfz} / {target_fluid_z} | The z coordinate of the fluid the player’s looking at | z coordinate     | if the player is looking at a fluid | None           |
+
+**Target Entity:**
+| Variable                   | Description                                           | Num Value        | Bool Value                           | Flags          |
+|----------------------------|-------------------------------------------------------|------------------|--------------------------------------|----------------|
+| {target_entity}           | The name of the entity the player's looking at         | length of output | if the player is looking at a entity | [String](link) |
+| {target_entity_id}        | The id of the entity the player's looking at           | length of output | if the player is looking at a entity | [String](link) |
+| {tex} / {target_entity_x} | The x coordinate of the entity the player’s looking at | x coordinate     | if the player is looking at a entity | None           |
+| {tey} / {target_entity_y} | The y coordinate of the entity the player’s looking at | y coordinate     | if the player is looking at a entity | None           |
+| {tez} / {target_entity_z} | The z coordinate of the entity the player’s looking at | z coordinate     | if the player is looking at a entity | None           |
+
+</details>
+
+<details>
+<summary><h3>Variables not show in the F3 screen:</h3></summary>
+
+**General:**
+| Variable                | Description                                                                            | Num Value              | Bool Value                | Flags             |
+|-------------------------|----------------------------------------------------------------------------------------|------------------------|---------------------------|-------------------|
+| {server_light_sky}      | The light level of where the player is that’s from the sky (reported by the server)    | light level from sky   | `false` if can't get info | None              |
+| {server_light_block}    | The light level of where the player is that’s from blocks (reported by the server)     | light level from block | `false` if can't get info | None              |
+| {dimension}             | The dimention the player is in. Ex: “Overworld”, “The Nether”, "The End"               | length of output       | length of output > 0      | [String](link)    |
+| {biome}                 | The biome the player is in. Ex: “Plains", “Desert”                                     | length of output       | length of output > 0      | [String](link)    |
+| {mods}                  | The amount of mods installed                                                           | mods installed         | `true`                    | None              |
+| {ping}                  | The ping to the server                                                                 | the ping               | if greater than 0         | None              |
+| {address}               | The address (as written in the address field) of the server                            | length of output       | length of output > 0      | [String](link)    |
+| {velocity_xz}           | Horizontal (XZ) velocity in blocks per second                                          | the velocity           | if greater than 0         | [Precision](link) |
+| {velocity_y}            | Vertical (Y) velocity in blocks per second                                             | the velocity           | if greater than 0         | [Precision](link) |
+| {velocity_xyz}          | Total (XYZ) velocity in blocks per second                                              | the velocity           | if greater than 0         | [Precision](link) |
+| {velocity_xz_kmh}       | Horizontal (XZ) velocity in kilometers per hour (km/h)                                 | the velocity           | if greater than 0         | [Precision](link) |
+| {velocity_y_kmh}        | Vertical (Y) velocity in kilometers per hour (km/h)                                    | the velocity           | if greater than 0         | [Precision](link) |
+| {velocity_xyz_kmh}      | Total (XYZ) velocity in kilometers per hour (km/h)                                     | the velocity           | if greater than 0         | [Precision](link) |
+| {hour} / {hour12}       | In Minecraft’s time scale                                                              | the hour               | `true`                    | None              |
+| {hour24}                | In Minecraft’s time scale                                                              | the hour               | `true`                    | None              |
+| {minute}                | In Minecraft’s time scale                                                              | the minute             | `true`                    | None              |
+| {am_pm}                 | In Minecraft’s time scale                                                              | length of output       | length of output > 0      | [String](link)    |
+| {real_time:time_format} | Displays the irl time, based on the format in  time_format . For formatting look  here | length of output       | length of output > 0      | [String](link)    |
+| {stat:<stat>} / {stat:<type>:<value>} | Retrieve a stat               | value saved in the stat | if value > 0            | [Precision](link), [Formatted](link) |
+| {rex} / {region_x}                    | Region X                      | the x                   | if x > 0                | None                                 |
+| {rez} / {region_z}                    | Region Z                      | the z                   | if z > 0                | None                                 |
+| {rrx} / {region_relative_x}           | Region Relative X             | the x                   | if x > 0                | None                                 |
+| {rrz} / {region_relative_z}           | Regixon Relative Z            | the z                   | if z > 0                | None                                 |
+| {cpu} / {cpu_usage}                   | CPU Usage                     | cpu usage               | `true`                  | [Precision](link)                    |
+| {slime_chunk}                         | If the chunk is a slime chunk | 0 (false), 1 (true)     | if chunk is slime chunk | None                                 |
+
+**Held Items:**
+| Variable                                   | Description                                                 | Num Value           | Bool Value           | Flags             |
+|--------------------------------------------|-------------------------------------------------------------|---------------------|----------------------|-------------------|
+| {item}                                     | Name of item in player's main hand                          | length of output    | length of output > 0 | [String](link)    |
+| {item_id}                                  | Id of item in player's main hand                            | length of output    | length of output > 0 | [String](link)    |
+| {item_dur} / {item_durability}             | Durability of item in player's main hand                    | durability          | if greater than 0    | None              |
+| {item_max_dur} / {item_max_durability}     | Max durability of item in player's main hand                | max durability      | if greater than 0    | None              |
+| {item_dur_per} / {item_durability_percent} | Percentage of durability left of item in player's main hand | durability %        | if greater than 0    | [Precision](link) |
+| {item_has_dur} / {item_has_durability}     | If the item in the player's main hand can have durability   | 0 (false), 1 (true) | can have durability  | None              |
+| {oitem} / {offhand_item}                            | Name of item in player's offhand                          | length of output    | length of output > 0 | [String](link)    |
+| {oitem_id} / {offhand_item_id}                      | Id of item in player's offhand                            | length of output    | length of output > 0 | [String](link)    |
+| {oitem_dur} / {offhand_item_durability}             | Durability of item in player's offhand                    | durability          | if greater than 0    | None              |
+| {oitem_max_dur} / {offhand_item_max_durability}     | Max durability of item in player's offhand                | max durability      | if greater than 0    | None              |
+| {oitem_dur_per} / {offhand_item_durability_percent} | Percentage of durability left of item in player's offhand | durability %        | if greater than 0    | [Precision](link) |
+| {oitem_has_dur} / {offhand_item_has_durability}     | If the item in the player's offhand can have durability   | 0 (false), 1 (true) | can have durability  | None              |
+
+**If Sodium is installed:**
+| Variable                       | Description                                   | Num Value         | Bool Value            | Flags |
+|--------------------------------|-----------------------------------------------|-------------------|-----------------------|-------|
+| {sodium_version}               | Sodium Version                                | length of output  | length of output > 0  | None  |
+| {sodium_chunk_arena_allocator} | Sodium Chunk Arena Memory Allocater           | length of output  | length of output > 0  | None  |
+| {sodium_staging_buffers}       | Sodium Staging Buffers                        | staging buffers   | if greater than 0     | None  |
+| {sodium_buffer_objects}        | Sodium Device Buffer Objects                  | buffer objects    | if greater than 0     | None  |
+| {sodium_memory_used}           | Sodium Device Memory Used                     | memory used       | if greater than 0     | None  |
+| {sodium_memory_allocated}      | Sodium Device Memory Allocated                | memory allocated  | if greater than 0     | None  |
+
+**If Iris is installed:**
+| Variable                       | Description                                   | Num Value         | Bool Value            | Flags |
+|--------------------------------|-----------------------------------------------|-------------------|-----------------------|-------|
+| {iris_version}                 | Iris Version                                  | length of output  | length of output > 0  | None  |
+| {iris_shaderpack}              | Shaderpack file loaded                        | length of output  | length of output > 0  | None  |
+| {iris_shaderpack_profile}      | Shaderpack profile loaded                     | length of output  | length of output > 0  | None  |
+| {iris_shaderpack_changes}      | How many changes the user made to the profile | number of changes | number of changes > 0 | None  |
+</details>
