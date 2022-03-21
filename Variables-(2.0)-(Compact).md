@@ -93,7 +93,7 @@
 </details>
 
 <details>
-<summary><h3>Right Side, Section 1:</h3></summary>
+<summary><h3>Right Side, Top:</h3></summary>
 
 **Line 1:**
 |Line| Variable       | Description                           | Num Value        | Bool Value           | Flags |
