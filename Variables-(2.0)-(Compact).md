@@ -28,4 +28,7 @@
 |||||||
 |  6 | {p} / {particles}            | Number of particles visable or loaded (not sure) | number of particles | if more than 0 particles | None  |
 |  6 | {entities_loaded}            | Total entities in the loaded area (again)               | total entities      | if more than 0 entities  | None  |
+|  9 | {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether” | length of output | length of output > 0 | [String](link) |
+|  9 | {fc} / {force_loaded_chunks} | Number of forced loaded chunks                                                              | number of chunks | number of chunks > 0 | None           |
+
 </details>
