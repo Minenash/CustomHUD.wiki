@@ -14,6 +14,9 @@ The stats variable allows you to get the value from a minecraft statistic.
 | killed_by | entity_id | {stat:killed_by:player}    |
 
 **General Statistics:**
+<details>
+<summary>See Full List</summary>
+
 |           Stat          | Formatter |
 |:-----------------------:|:---------:|
 |        leave_game       |  default  |
@@ -89,3 +92,15 @@ The stats variable allows you to get the value from a minecraft statistic.
 |       interact_with_anvil       |  default  |
 |     interact_with_grindstone    |  default  |
 | interact_with_smithing_table |  default  |
+</details>
+
+#### Formatters:
+
+When the stat variable uses the `-f` flag, it uses the formatter
+
+|Formatter     |Description                                                         |
+|:------------:|--------------------------------------------------------------------|
+|default       | simple count                                                       |
+|divide_by_ten | simple count / 10                                                  |
+|time          | turns the raw ticks into years, days, hours, minutes, and seconds  |
+|distance      | turns the raw centimeters into kilometers, meters, and centimeters |
