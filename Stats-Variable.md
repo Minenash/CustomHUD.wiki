@@ -1,6 +1,7 @@
 The stats variable allows you to get the value from a minecraft statistic.
 
-**Typed Statistics:**
+### Typed Statistics:
+
 `{stat:<type>:<value>}`
 |    Type   | Value     | Example                    |
 |:---------:|-----------|----------------------------|
@@ -13,7 +14,9 @@ The stats variable allows you to get the value from a minecraft statistic.
 |   killed  | entity_id | {stat:killed:cow}          |
 | killed_by | entity_id | {stat:killed_by:player}    |
 
-**General Statistics:**
+### General Statistics:
+
+`{stat:<stat>}`
 <details>
 <summary>See Full List</summary>
 
