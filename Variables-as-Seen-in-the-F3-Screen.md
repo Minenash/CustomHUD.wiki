@@ -172,13 +172,13 @@
 |--------------------------|-------------------------------------------|---------------------------|------------|---------------|
 | {memory_used_percentage} | Percentage of used memory to total memory | percentage of used memory | `true`     | [Precision and Scale]() |
 | {memory_used}            | Memory being used                         | memory used               | `true`     | None          |
-| {total_memory}           | Total memory minecraft has access to      | total memory              | `true`     | None          |
+| {memory_total}           | Total memory minecraft has access to      | total memory              | `true`     | None          |
 
 **Line 3:**
 | Variable               | Description                             | Num Value                      | Bool Value | Flags         |
 |------------------------|-----------------------------------------|--------------------------------|------------|---------------|
-| {allocated_percentage} | Percentage of allocated to total memory | percentage of allocated memory | `true`     | [Precision and Scale]() |
-| {allocated}            | Total memory will attempt to use        | allocated memory               | `true`     | None          |
+| {memory_allocated_percentage} | Percentage of allocated to total memory | percentage of allocated memory | `true`     | [Precision and Scale]() |
+| {memory_allocated}            | Total memory will attempt to use        | allocated memory               | `true`     | None          |
 
 **Line 5 (Shown in F3 when Sodium or Iris is installed, but the variable can be used without it):**
 | Variable   | Description                | Num Value                  | Bool Value | Flags         |
