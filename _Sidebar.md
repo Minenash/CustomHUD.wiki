@@ -4,7 +4,7 @@
   - [Global Flags](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#global-flags)
   - [Section Options](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#section-options)
 - Variables
-  - [Reference (WIP, single table)]()
+  - [Reference (1 Table)](https://github.com/Minenash/CustomHUD/wiki/Variable-Reference)
   - [F3 Screen in variables](https://github.com/Minenash/CustomHUD/wiki/Variables-as-Seen-in-the-F3-Screen) [\(Compact\)](https://github.com/Minenash/CustomHUD/wiki/Variables-as-Seen-in-the-F3-Screen-(Compact))
   - [Variable Flags](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags)
 - [Conditonals](https://github.com/Minenash/CustomHUD/wiki/Conditonals)
