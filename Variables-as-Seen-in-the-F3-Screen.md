@@ -140,10 +140,10 @@
 | {monsters}                   | Total amount of monsters in the loaded chunks                            | number of mobs         | if greater than 0 | None  |
 | {creatures}                  | The total amount of creatures in the loaded chunks                       | number of mobs         | if greater than 0 | None  |
 | {ambient_mobs}               | The total amount of ambient mobs in the loaded chunks                    | number of mobs         | if greater than 0 | None  |
+| {axolotls}                   | The total amount of axolotls in the loaded chunks                        | number of mobs         | if greater than 0 | None  |
+| {underground_water_creature} | The total amount of underground water creature mobs in the loaded chunks | number of mobs         | if greater than 0 | None  |
 | {water_creatures}            | The total amount of water creatures in the loaded chunks                 | number of mobs         | if greater than 0 | None  |
 | {water_ambient_mobs}         | The total amount of ambient water mobs in the loaded chunks              | number of mobs         | if greater than 0 | None  |
-| {underground_water_creature} | The total amount of underground water creature mobs in the loaded chunks | number of mobs         | if greater than 0 | None  |
-| {axolotls}                   | The total amount of axolotls in the loaded chunks                        | number of mobs         | if greater than 0 | None  |
 | {misc_mobs}                  | The total amount of miscellaneous mobs in the loaded chunks              | number of mobs         | if greater than 0 | None  |
 
 **Line 14:**
