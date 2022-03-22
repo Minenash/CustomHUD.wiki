@@ -13,7 +13,7 @@
 | Variable        | Description                                       | Num Value                         | Bool Value                                           | Flags          |
 |-----------------|---------------------------------------------------|-----------------------------------|------------------------------------------------------|----------------|
 | {fps}           | Frames per Second                                 | the fps                           | `true`                                               | None           |
-| {max_fps}       | Fps Limit set in the settings.  `-` if set to max | the max fps                       | `true` if the limit is set to max, `false` otherwise | None           |
+| {max_fps}       | Fps Limit set in the settings.  `-` if set to max | the max fps                       | `false` if the limit is set to max, `true` otherwise | None           |
 | {vsync}       | If vsync is enabled or not | 0 (off), 1 (on) | if vsync is enabled | None           |
 | {graphics_mode} | Graphics Quality (Fast, Fancy, or Fabulous)       | 0 (fast), 1 (fancy), 2 (fabulous) | `true`                                               | [String](link) |
 | {clouds}        | Cloud Quality (Off, Fast, Fancy)                  | 0 (off), 1 (fast), 2 (fancy)      | if clouds are on                                     | [String](link) |
