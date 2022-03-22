@@ -1,5 +1,7 @@
 Minecraft has a few built-in fonts that I've slightly modified so that characters not in the font still worked
 
+Global Flag: `==Font: <font>==`
+
 |                        Font                       |       Identifier      | Alphabet |
 |:-------------------------------------------------:|:---------------------:|:--------:|
 |                      Default                      | minecraft:default     | ![default](https://user-images.githubusercontent.com/12193049/159389379-35d49687-06e8-4d72-8325-753504f0984c.png) |
