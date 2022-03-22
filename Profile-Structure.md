@@ -34,7 +34,7 @@ Each section is **optional**, and **order doesn't matter**. If you only want the
 |   LineSpacing   | How much space there is between lines  |    Integer   |         2         |
 |   TargetRange   | How far does the target variables work |    Integer   |         20        |
 |    TextShadow   | Should the text have a shadow          | true / false |        true       |
-|   [Font](link)  | Font the text should be rendered in    |  Identifier  | minecraft:default |
+|   [Font](https://github.com/Minenash/CustomHUD/wiki/Fonts)  | Font the text should be rendered in    |  Identifier  | minecraft:default |
 
 Examples:
 ```
