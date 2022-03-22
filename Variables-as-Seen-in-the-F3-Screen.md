@@ -98,7 +98,7 @@ Display: {display_width}x{display_height}
 **Line 9:**
 | Variable                     | Description                                                                                 | Num Value        | Bool Value           | Flags          |
 |------------------------------|---------------------------------------------------------------------------------------------|------------------|----------------------|----------------|
-| {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether”<br>- Related: [{dimension}](link) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
+| {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether”<br>- Related: [{dimension}](#dimension) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {fc} / {force_loaded_chunks} | Number of forced loaded chunks                                                              | number of chunks | number of chunks > 0 | None           |
 </details>
 
@@ -164,7 +164,7 @@ Display: {display_width}x{display_height}
 **Line 8:**
 | Variable   | Description                                                                                                     | Num Value        | Bool Value           | Flags          |
 |------------|-----------------------------------------------------------------------------------------------------------------|------------------|----------------------|----------------|
-| {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” <br>- Related: [{biome}](link) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
+| {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” <br>- Related: [{biome}](#biome) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 
 **Line 9:**
 | Variable                   | Description                                                  | Num Value                    | Bool Value | Flags             |
@@ -273,10 +273,11 @@ Display: {display_width}x{display_height}
 **General:**
 | Variable                | Description                                                                            | Num Value              | Bool Value                | Flags             |
 |-------------------------|----------------------------------------------------------------------------------------|------------------------|---------------------------|-------------------|
+| <a id="dimension"></a>{tps} | How many ticks happen every second on the integrated server. Maxes to 20<br>- Only works in **singleplayer**| the ticks per second | `true` | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 | {server_light_sky}      | The light level of where the player is that’s from the sky (reported by the server)    | light level from sky   | `false` if can't get info | None              |
 | {server_light_block}    | The light level of where the player is that’s from blocks (reported by the server)     | light level from block | `false` if can't get info | None              |
-| {dimension}             | The dimention the player is in. Ex: “Overworld”, “The Nether”, "The End"               | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
-| {biome}                 | The biome the player is in. Ex: “Plains", “Desert”                                     | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
+| <a id="dimension"></a>{dimension} | The dimention the player is in. Ex: “Overworld”, “The Nether”, "The End"               | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
+| <a id="biome"></a>{biome} | The biome the player is in. Ex: “Plains", “Desert”                                     | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
 | {mods}                  | The amount of mods installed                                                           | mods installed         | `true`                    | None              |
 | {ping}                  | The ping to the server                                                                 | the ping               | if greater than 0         | None              |
 | {address}               | The address (as written in the address field) of the server                            | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
