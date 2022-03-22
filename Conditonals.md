@@ -4,6 +4,8 @@ Conditionals allow you to change what is displayed depending on the result of so
 - {{*conditional*, "*what to display if true*"}} **OR**
 - {{*conditional*, "*what to display if true*", "*what to display if false*"}}
 
+You can nest conditionals **one deep**, by using `'`s instead of `"`s
+
 Empty lines caused by empty arguments get ignored. So any lines you manually put into the profile files, will stay, but if that's your only argument on a line, then you won't have an empty line
 
 **To see when a variable will produce true or false, check the [Variable Reference](https://github.com/Minenash/CustomHUD/wiki/Variable-Reference), specifically the Bool column. But here are some general principles:**
