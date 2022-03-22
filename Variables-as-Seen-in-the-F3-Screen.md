@@ -64,7 +64,7 @@ Display: {display_width}x{display_height}
 **Line 3:**
 | Variable                  | Description                                                                                                                 | Num Value                           | Bool Value                                              | Flags |
 |---------------------------|-----------------------------------------------------------------------------------------------------------------------------|-------------------------------------|---------------------------------------------------------|-------|
-| {ms_ticks}                | The time it takes for a tick on the integrated server in milliseconds.<br> - **Singleplayer Only**<br> - Related: [{tps}](link) | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
+| {ms_ticks}                | The time it takes for a tick on the integrated server in milliseconds.<br> - **Singleplayer Only**<br> - Related: [{tps}](#tps) | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
 | {tx} / {packets_sent}     | Number of packets sent by the client to the server                                                                          | number of packets                   | `true`                                                  | None  |
 | {rx} / {packets_received} | Number of packets received by the client from the server                                                                    | number of packets                   | `true`                                                  | None  |
 
