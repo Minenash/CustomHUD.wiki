@@ -14,7 +14,8 @@
 | {clouds}        | Cloud Quality (Off, Fast, Fancy)                  | 0 (off), 1 (fast), 2 (fancy)      | if clouds are on                                     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {biome_blend}   | The player's biome blend setting                  | the biome blend                   | if biome blend is enabled                            | None           |
 ||||||
-| {ms_ticks}                | The time it takes for a tick on the integrated server in milliseconds.<br> - **Singleplayer Only** - Related: [{tps}](link) | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
+| {tps}                | How many ticks happen every second on the integrated server. Maxes to 20<br> - **Singleplayer Only** | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
+| {ms_ticks}                | The time it takes for a tick on the integrated server in milliseconds<br> - **Singleplayer Only** | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
 | {tx} / {packets_sent}     | Number of packets sent by the client to the server                                                                          | number of packets                   | `true`                                                  | None  |
 | {rx} / {packets_received} | Number of packets received by the client from the server                                                                    | number of packets                   | `true`                                                  | None  |
 ||||||
@@ -68,7 +69,7 @@
 | {shm}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material or is liquid. (reported by the server)      | the y coordinate | `false` if can't get info | None  |
 | {shml}   | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material and is not leaves. (reported by the server) | the y coordinate | `false` if can't get info | None  |
 | {biome}                 | The biome the player is in. Ex: “Plains", “Desert”                                     | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
-| {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” <br>- Related: [{biome}](link) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
+| {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {local_difficulty}         | Shows the difficulty of the chunk the player is in           | the local difficulty         | `true`     | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 | {clamped_local_difficulty} | Shows the difficulty of the chunk the player is in (clamped) | the clamped local difficulty | `true`     | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 | {day}                      | The number of in-game days the player has been in the world  | number of days               | `true`     | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
