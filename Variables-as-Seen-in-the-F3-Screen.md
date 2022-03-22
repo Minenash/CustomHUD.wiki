@@ -269,11 +269,11 @@ Display: {display_width}x{display_height}
 
 <details>
 <summary><h3>Variables not show in the F3 screen:</h3></summary>
-
+<a id="tps"></a>
 **General:**
 | Variable                | Description                                                                            | Num Value              | Bool Value                | Flags             |
 |-------------------------|----------------------------------------------------------------------------------------|------------------------|---------------------------|-------------------|
-| <a id="dimension">{tps}</a> | How many ticks happen every second on the integrated server. Maxes to 20<br>- Only works in **singleplayer**| the ticks per second | `true` | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
+| {tps} | How many ticks happen every second on the integrated server. Maxes to 20<br>- Only works in **singleplayer**| the ticks per second | `true` | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 | {server_light_sky}      | The light level of where the player is that’s from the sky (reported by the server)    | light level from sky   | `false` if can't get info | None              |
 | {server_light_block}    | The light level of where the player is that’s from blocks (reported by the server)     | light level from block | `false` if can't get info | None              |
 | <a id="dimension">{dimension}</a> | The dimention the player is in. Ex: “Overworld”, “The Nether”, "The End"               | length of output       | length of output > 0      | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)    |
