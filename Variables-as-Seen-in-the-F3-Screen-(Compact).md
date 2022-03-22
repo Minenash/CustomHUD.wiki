@@ -103,10 +103,10 @@
 ||||||
 |  2 | {memory_used_percentage} | Percentage of used memory to total memory | percentage of used memory | `true`     | [Precision and Scale]() |
 |  2 | {memory_used}            | Memory being used                         | memory used               | `true`     | None          |
-|  2 | {total_memory}           | Total memory minecraft has access to      | total memory              | `true`     | None          |
+|  2 | {memory_total}           | Total memory minecraft has access to      | total memory              | `true`     | None          |
 ||||||
-|  3 | {allocated_percentage} | Percentage of allocated to total memory | percentage of allocated memory | `true`     | [Precision and Scale]() |
-|  3 | {allocated}            | Total memory will attempt to use        | allocated memory               | `true`     | None          |
+|  3 | {memory_allocated_percentage} | Percentage of allocated to total memory | percentage of allocated memory | `true`     | [Precision and Scale]() |
+|  3 | {memory_allocated}            | Total memory will attempt to use        | allocated memory               | `true`     | None          |
 ||||||
 | 4/5| {off_heap} | Memory that's off the heap<br>- Shown in F3 when Sodium or Iris is installed<br>- Still works without them though| memory that's off the heap | `true`     | [Precision and Scale]() |
 ||||||
