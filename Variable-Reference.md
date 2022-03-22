@@ -2,7 +2,7 @@
 
 | Variable         | Description                                     | Number Value     | Boolean Value        | Flags          |
 |------------------:|-------------------------------------------------|:------------------:|:----------------------:|:----------------:|
-| [{stat:\<stat\>} / {stat:\<type\>:\<value\>}](https://github.com/Minenash/CustomHUD/wiki/Stats-Variable) | Retrieve a stat               | value saved in the stat | if value > 0            | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale), [Formatted](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#formatted-only-for-the-statstat-variable) |
+| [{stat:\<stat\>}<br>{stat:\<type\>:\<value\>}](https://github.com/Minenash/CustomHUD/wiki/Stats-Variable) | Retrieve a stat               | value saved in the stat | if value > 0            | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale), [Formatted](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#formatted-only-for-the-statstat-variable) |
 | {version}        | The minecraft version. (Ex: `1.16.2`, `20w34a`) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {client_version} | Game Version: (probably `fabric`)               | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {modded_name}    | Client Brand Name: (probably `Fabric`)          | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
