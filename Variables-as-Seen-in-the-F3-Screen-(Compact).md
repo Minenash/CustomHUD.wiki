@@ -79,10 +79,10 @@
 | 13 | {monsters}                   | Total amount of monsters in the loaded chunks                            | number of mobs         | if greater than 0 | None  |
 | 13 | {creatures}                  | The total amount of creatures in the loaded chunks                       | number of mobs         | if greater than 0 | None  |
 | 13 | {ambient_mobs}               | The total amount of ambient mobs in the loaded chunks                    | number of mobs         | if greater than 0 | None  |
+| 13 | {axolotls}                   | The total amount of axolotls in the loaded chunks                        | number of mobs         | if greater than 0 | None  |
+| 13 | {underground_water_creature} | The total amount of underground water creature mobs in the loaded chunks | number of mobs         | if greater than 0 | None  |
 | 13 | {water_creatures}            | The total amount of water creatures in the loaded chunks                 | number of mobs         | if greater than 0 | None  |
 | 13 | {water_ambient_mobs}         | The total amount of ambient water mobs in the loaded chunks              | number of mobs         | if greater than 0 | None  |
-| 13 | {underground_water_creature} | The total amount of underground water creature mobs in the loaded chunks | number of mobs         | if greater than 0 | None  |
-| 13 | {axolotls}                   | The total amount of axolotls in the loaded chunks                        | number of mobs         | if greater than 0 | None  |
 | 13 | {misc_mobs}                  | The total amount of miscellaneous mobs in the loaded chunks              | number of mobs         | if greater than 0 | None  |
 | 14 | {sounds} / {streaming_sounds}         | The number of streaming sounds currently playing (like breaking/placing blocks) | number of spawn chunks | if greater than 0 | None  |
 | 14 | {max_sounds} / {max_streaming_sounds} | The max amount of streaming sounds that can play at once                        | number of mobs         | if greater than 0 | None  |
