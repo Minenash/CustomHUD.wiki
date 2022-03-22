@@ -9,7 +9,7 @@
 |  1 | {modded_name}    | Client Brand Name: (probably `Fabric`)          | length of output | length of output > 0 | [String](link) |
 |||||||
 |  2 | {fps}           | Frames per Second                                 | the fps                           | `true`                                               | None           |
-|  2 | {max_fps}       | Fps Limit set in the settings.  `-` if set to max | the max fps                       | `true` if the limit is set to max, `false` otherwise | None           |
+|  2 | {max_fps}       | Fps Limit set in the settings.  `-` if set to max | the max fps                       | `falst` if the limit is set to max, `true` otherwise | None           |
 |  2 | {vsync}       | If vsync is enabled or not | 0 (off), 1 (on) | if vsync is enabled | None           |
 |  2 | {graphics_mode} | Graphics Quality (Fast, Fancy, or Fabulous)       | 0 (fast), 1 (fancy), 2 (fabulous) | `true`                                               | [String](link) |
 |  2 | {clouds}        | Cloud Quality (Off, Fast, Fancy)                  | 0 (off), 1 (fast), 2 (fancy)      | if clouds are on                                     | [String](link) |
