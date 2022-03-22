@@ -53,10 +53,12 @@ Examples:
 ==Section: <corner>, <x_offset>==
 ==Section: <corner>, <x_offset>, <y_offset>==
 ==Section: <corner>, <x_offset>, <y_offset>, <hide_on_chat>==
+==Section: <corner>, <x_offset>, <y_offset>, <hide_on_chat>, <width>==
 ```
 |    Option    |                      Description                      |                   Type                  | Default |
 |:------------:|:-----------------------------------------------------|:---------------------------------------:|:-------:|
 |    corner    | Which corner this section appears in                  | TopLeft / BottomLeft<br>TopRight / BottomRight |   N/A   |
 |   x_offset   | Left/Right offset                                     |                 Integer                 |    0    |
 |   y_offset   | Up/Down offset                                        |                 Integer                 |    0    |
-| hide_on_chat | Should this section hide when the chat screen is open |                true / false               |  false  |
+| hide_on_chat | Should this section hide when the chat screen is open |               true / false              |  false  |
+|     width    | How wide the background is. -1 means it fits to the content of the line |      Integer          |    -1    |
