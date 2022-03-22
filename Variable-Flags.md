@@ -1,4 +1,4 @@
-Variable flags are flags that can be put in the variable's {} that changes the output of the variable.
+Variable flags are flags that can be put in the variable's `{}` that changes the output of the variable.
 
 #### String:
 | Flag | Flag (long) |                           Description                          |     Example (In)    | Example (Out) |
