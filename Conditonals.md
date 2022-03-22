@@ -39,6 +39,8 @@ depends*:
 - If one of the values being compared is a number (not variable): number values
 - Else: string values
 
+You can also group by `()`s. Like `{{y > 60 & (z > 0 | x > 0), "Yes", "No"}}`
+
 #### Example 1:
 
 What if I wanted to show the nether equivalent coordinates, but when you're already in the nether **{nx}** and **{nz}** shows the overworld equivalent coordinates instead, but you want to show the correct label.
