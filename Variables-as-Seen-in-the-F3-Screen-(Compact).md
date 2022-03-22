@@ -57,7 +57,7 @@ Display: {display_width}x{display_height}
 |  2 | {clouds}        | Cloud Quality (Off, Fast, Fancy)                  | 0 (off), 1 (fast), 2 (fancy)      | if clouds are on                                     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 |  2 | {biome_blend}   | The player's biome blend setting                  | the biome blend                   | if biome blend is enabled                            | None           |
 |||||||
-|  3 | {ms_ticks}                | The time it takes for a tick on the integrated server in milliseconds.<br> - **Singleplayer Only** - Related: [{tps}](link) | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
+|  3 | {ms_ticks}                | The time it takes for a tick on the integrated server in milliseconds.<br> - **Singleplayer Only** <br>- Related: [{tps}](#variables-not-show-in-the-f3-screen) | the millisecond it takes for a tick | if it can get the value<br>(aka you're in singleplayer) | None  |
 |  3 | {tx} / {packets_sent}     | Number of packets sent by the client to the server                                                                          | number of packets                   | `true`                                                  | None  |
 |  3 | {rx} / {packets_received} | Number of packets received by the client from the server                                                                    | number of packets                   | `true`                                                  | None  |
 |||||||
@@ -76,7 +76,7 @@ Display: {display_width}x{display_height}
 |  6 | {p} / {particles}            | Number of particles visable or loaded (not sure) | number of particles | if more than 0 particles | None  |
 |  6 | {entities_loaded}            | Total entities in the loaded area (again)               | total entities      | if more than 0 entities  | None  |
 |||||||
-|  9 | {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether” | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
+|  9 | {dimension_id}               | The id of the dimension the player is in. Ex: “minecraft:overworld”, “minecraft:the_nether”<br>- Related: [{dimension}](#variables-not-show-in-the-f3-screen) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 |  9 | {fc} / {force_loaded_chunks} | Number of forced loaded chunks                                                              | number of chunks | number of chunks > 0 | None           |
 
 </details>
@@ -113,7 +113,7 @@ Display: {display_width}x{display_height}
 |  7 | {sho}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material. (reported by the server)                   | the y coordinate | `false` if can't get info | None  |
 |  7 | {shm}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material or is liquid. (reported by the server)      | the y coordinate | `false` if can't get info | None  |
 |  7 | {shml}   | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material and is not leaves. (reported by the server) | the y coordinate | `false` if can't get info | None  |
-|  8 | {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” <br>- Related: [{biome}](link) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
+|  8 | {biome_id} | The id of the biome the player is in. Ex: “minecraft:plains”, “minecraft:desert” <br>- Related: [{biome}](#variables-not-show-in-the-f3-screen) | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 |  9 | {local_difficulty}         | Shows the difficulty of the chunk the player is in           | the local difficulty         | `true`     | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 |  9 | {clamped_local_difficulty} | Shows the difficulty of the chunk the player is in (clamped) | the clamped local difficulty | `true`     | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 |  9 | {day}                      | The number of in-game days the player has been in the world  | number of days               | `true`     | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
