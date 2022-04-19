@@ -8,7 +8,7 @@
 | {modded_name}    | Client Brand Name: (probably `Fabric`)          | length of output | length of output > 0 | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 ||||||
 | {fps}           | Frames per Second                                 | the fps                           | `true`                                               | None           |
-| {max_fps}       | Fps Limit set in the settings.  `-` if set to max | the max fps                       | `falst` if the limit is set to max, `true` otherwise | None           |
+| {max_fps}       | Fps Limit set in the settings.  `-` if set to max | the max fps                       | `false` if the limit is set to max, `true` otherwise | None           |
 | {vsync}       | If vsync is enabled or not | 0 (off), 1 (on) | if vsync is enabled | None           |
 | {graphics_mode} | Graphics Quality (Fast, Fancy, or Fabulous)       | 0 (fast), 1 (fancy), 2 (fabulous) | `true`                                               | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {clouds}        | Cloud Quality (Off, Fast, Fancy)                  | 0 (off), 1 (fast), 2 (fancy)      | if clouds are on                                     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
