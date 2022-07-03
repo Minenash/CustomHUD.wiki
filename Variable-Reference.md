@@ -61,6 +61,8 @@
 | {light} / {client_light}             | The total light level of where the player is.                                       | light level            | `false` if can't get info | None  |
 | {light_sky} / {client_light_sky}     | The light level of where the player is that’s from the sky (reported by the client) | light level from sky   | `false` if can't get info | None  |
 | {light_block} / {client_light_block} | The light level of where the player is that’s from blocks (reported by the client)  | light level from block | `false` if can't get info | None  |
+| {moon_phase}      | The phase of the moon (1-8)    | the moon phase   | `true` | None                                                                       | 
+| {moon_phase_word} | The phase of the moon in words | length of output | `true` | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {chs}    | The Y coordinate of the highest non-air block at the player’s X/Z coordinate. (reported by the client)                                          | the y coordinate | `false` if can't get info | None  |
 | {chm}    | The Y coordinate of the highest block at the player’s X/Z coordinate that has a blocking-motion material or is liquid. (reported by the client) | the y coordinate | `false` if can't get info | None  |
 | {shs}    | The Y coordinate of the highest non-air block at the player’s X/Z coordinate. (reported by the server)                                               | the y coordinate | `false` if can't get info | None  |
@@ -91,6 +93,7 @@
 | {java_bit}     | If the java running is 32bit or 64bit | 32 or 64         | `true`               | None  |
 |||||
 | {cpu} / {cpu_usage}                   | CPU Usage                     | cpu usage               | `true`                  | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale)                    |
+| {gpu} / {gpu_usage}                   | GPU Usage                     | gpu usage               | `true`                  | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale)                    |
 | {memory_used_percentage} | Percentage of used memory to total memory | percentage of used memory | `true`     | [Precision and Scale]() |
 | {memory_used}            | Memory being used                         | memory used               | `true`     | None          |
 | {memory_total}           | Total memory minecraft has access to      | total memory              | `true`     | None          |
@@ -100,8 +103,13 @@
 |||||
 | {off_heap} | Memory that's off the heap<br>- Shown in F3 when Sodium or Iris is installed<br>- Still works without them though| memory that's off the heap | `true`     | [Precision and Scale]() |
 |||||
-| {display_width}  | Minecraft’s windows width   | the width  | `true`     | None          |
-| {display_height} | Minecraft’s windows height  | the height | `true`     | None          |
+| {display_width}  | Minecraft’s windows width   | the width  | if greater than 0     | None          |
+| {display_height} | Minecraft’s windows height  | the height | if greater than 0     | None          |
+| {display_refresh_rate} | Minecraft’s windows refresh rate  | the refresh rate | if greater than 0     | None          |
+| {cpu_name} | The name of the CPU | length of name | length of output > 0     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)          |
+| {gpu_name} | The name of the GPU | length of name | length of output > 0     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)          |
+| {cpu_cores} | Minecraft’s windows refresh rate  | the refresh rate | if greater than 0     | None          |
+| {cpu_threads} | Minecraft’s windows refresh rate  | the refresh rate | if greater than 0     | None          |
 | {server_light_sky}      | The light level of where the player is that’s from the sky (reported by the server)    | light level from sky   | `false` if can't get info | None              |
 | {server_light_block}    | The light level of where the player is that’s from blocks (reported by the server)     | light level from block | `false` if can't get info | None              |
 | {mods}                  | The amount of mods installed                                                           | mods installed         | `true`                    | None              |
