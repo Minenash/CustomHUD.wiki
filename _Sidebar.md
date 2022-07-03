@@ -1,4 +1,4 @@
-**v2.0**
+**v2.0 and above**
 - [Home](https://github.com/Minenash/CustomHUD/wiki)
 - [Profile Structure](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure)
   - [Global Flags](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#global-flags)
