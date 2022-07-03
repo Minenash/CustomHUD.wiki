@@ -60,6 +60,7 @@ Display: {display_width}x{display_height}
 | {graphics_mode} | Graphics Quality (Fast, Fancy, or Fabulous)       | 0 (fast), 1 (fancy), 2 (fabulous) | `true`                                               | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {clouds}        | Cloud Quality (Off, Fast, Fancy)                  | 0 (off), 1 (fast), 2 (fancy)      | if clouds are on                                     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {biome_blend}   | The player's biome blend setting                  | the biome blend                   | if biome blend is enabled                            | None           |
+| {gpu} / {gpu_usage}                   | GPU Usage                     | gpu usage               | `true`                  | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale)                    |
 
 **Line 3:**
 | Variable                  | Description                                                                                                                 | Num Value                           | Bool Value                                              | Flags |
@@ -227,11 +228,13 @@ Display: {display_width}x{display_height}
 |------------|----------------------------|----------------------------|------------|---------------|
 | {off_heap} | Memory that's off the heap | memory that's off the heap | `true`     | [Precision and Scale]() |
 
-**Line ?:**
+**Other:**
 | Variable         | Description                 | Num Value  | Bool Value | Flags         |
 |------------------|-----------------------------|------------|------------|---------------|
+| {cpu_name} | The name of the CPU | length of name | length of output > 0     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)          |
 | {display_width}  | Minecraft’s windows width   | the width  | `true`     | None          |
 | {display_height} | Minecraft’s windows height  | the height | `true`     | None          |
+| {gpu_name} | The name of the GPU | length of name | length of output > 0     | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string)          |
 
 </details>
 
@@ -288,6 +291,8 @@ Display: {display_width}x{display_height}
 | {velocity_xz_kmh}       | Horizontal (XZ) velocity in kilometers per hour (km/h)                                 | the velocity           | if greater than 0         | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 | {velocity_y_kmh}        | Vertical (Y) velocity in kilometers per hour (km/h)                                    | the velocity           | if greater than 0         | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
 | {velocity_xyz_kmh}      | Total (XYZ) velocity in kilometers per hour (km/h)                                     | the velocity           | if greater than 0         | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale) |
+| {moon_phase}      | The phase of the moon (1-8)    | the moon phase   | `true` | None                                                                       | 
+| {moon_phase_word} | The phase of the moon in words | length of output | `true` | [String](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#string) |
 | {hour} / {hour12}       | In Minecraft’s time scale                                                              | the hour               | `true`                    | None              |
 | {hour24}                | In Minecraft’s time scale                                                              | the hour               | `true`                    | None              |
 | {minute}                | In Minecraft’s time scale                                                              | the minute             | `true`                    | None              |
@@ -300,6 +305,9 @@ Display: {display_width}x{display_height}
 | {rrz} / {region_relative_z}           | Regixon Relative Z            | the z                   | if z > 0                | None                                 |
 | {cpu} / {cpu_usage}                   | CPU Usage                     | cpu usage               | `true`                  | [Precision & Scale](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags#precision--scale)                    |
 | {slime_chunk}                         | If the chunk is a slime chunk | 0 (false), 1 (true)     | if chunk is slime chunk | None                                 |
+| {cpu_cores} | Minecraft’s windows refresh rate  | the refresh rate | if greater than 0     | None          |
+| {cpu_threads} | Minecraft’s windows refresh rate  | the refresh rate | if greater than 0     | None          |
+| {display_refresh_rate} | Minecraft’s windows refresh rate  | the refresh rate | if greater than 0     | None          |
 
 **Held Items:**
 | Variable                                   | Description                                                 | Num Value           | Bool Value           | Flags             |
