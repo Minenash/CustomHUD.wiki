@@ -3,7 +3,7 @@
 - [Profile Structure](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure)
   - [Global Flags](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#global-flags)
   - [Section Options](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#section-options)
-- [Variables (list)](https://jákob.com/docs/customhud/variables)
+- [Variables (List)](https://jákob.com/docs/customhud/variables)
   - [Variable Flags](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags)
   - [Stats Variable](https://github.com/Minenash/CustomHUD/wiki/Stats-Variable)
 - [Conditonals](https://github.com/Minenash/CustomHUD/wiki/Conditonals)
