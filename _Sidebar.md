@@ -1,12 +1,12 @@
 **v3.0**
-- [New Wiki](https://minenash.com/docs/customhud/3.0.0/getting_started.html)
+- [New Wiki](https://customhud.dev/3.0.0/getting_started.html)
 ***
 **v2.1**
 - [Home](https://github.com/Minenash/CustomHUD/wiki)
 - [Profile Structure](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure)
   - [Global Flags](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#global-flags)
   - [Section Options](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure#section-options)
-- [Variables (List)](https://jákob.com/docs/customhud/variables)
+- [Variables (List)](https://customhud.dev/2.1.0/variables.html)
   - [Variable Flags](https://github.com/Minenash/CustomHUD/wiki/Variable-Flags)
   - [Stats Variable](https://github.com/Minenash/CustomHUD/wiki/Stats-Variable)
 - [Conditonals](https://github.com/Minenash/CustomHUD/wiki/Conditonals)
