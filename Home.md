@@ -1,6 +1,6 @@
 Welcome to the CustomHUD wiki!
 
-Using v3.0.0 or above? [Go here for the new wiki](https://minenash.com/docs/customhud/3.0.0/getting_started.html)
+Using v3.0.0 or above? [Go here for the new wiki](https://minenash.com/docs/customhud/3.0.0/getting_started.html)  
 Using v1.2.3 or below? [Go here for the old wiki](https://github.com/Minenash/CustomHUD/wiki/Home-(v1.2.3))
 
 Everything you need is on the sidebar.
