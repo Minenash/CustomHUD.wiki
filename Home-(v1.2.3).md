@@ -1,4 +1,4 @@
-Welcome to the CustomHUD wiki (v1.2.3)!
+Welcome to the old CustomHUD wiki (v1.2.3)!
 
 * View the general structure [here](https://github.com/Minenash/CustomHUD/wiki/General-Structure-(v1.2.3))
 * View the full list of available variables [here](https://github.com/Minenash/CustomHUD/wiki/Variables-(v1.2.3))
