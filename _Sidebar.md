@@ -1,3 +1,6 @@
+**v3.0**
+- [New Documentation](https://minenash.com/docs/customhud/3.0.0/getting_started.html)
+
 **v2.1**
 - [Home](https://github.com/Minenash/CustomHUD/wiki)
 - [Profile Structure](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure)
