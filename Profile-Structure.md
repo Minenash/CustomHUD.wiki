@@ -1,3 +1,5 @@
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/profile_sections.html
+
 **Profile Structure:**
 ```
 //Put Any Global Flags Here
