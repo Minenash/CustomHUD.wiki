@@ -1,4 +1,4 @@
-## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/profile_sections.html
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/profile_sections
 
 **Profile Structure:**
 ```
