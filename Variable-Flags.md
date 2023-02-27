@@ -1,3 +1,5 @@
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/variable_flags
+
 Variable flags are flags that can be put in the variable's `{}` that changes the output of the variable.
 
 #### String:
