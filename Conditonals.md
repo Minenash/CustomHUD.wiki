@@ -1,3 +1,5 @@
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/colors.html
+
 Conditionals allow you to change what is displayed depending on the result of some variables.
 
 **The syntax is**
