@@ -1,6 +1,5 @@
 **v3.0**
 - [New Wiki](https://customhud.dev/v3/getting_started)
-***
 **v2.1**
 - [New Wiki](https://customhud.dev/v2/getting_started)
 ***
