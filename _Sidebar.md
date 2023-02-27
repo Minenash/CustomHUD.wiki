@@ -1,6 +1,10 @@
 **v3.0**
-- [New Wiki](https://customhud.dev/3.0.0/getting_started.html)
+- [New Wiki](https://customhud.dev/v3/getting_started)
 ***
+**v2.1**
+- [New Wiki](https://customhud.dev/v2/getting_started)
+***
+<!--
 **v2.1**
 - [Home](https://github.com/Minenash/CustomHUD/wiki)
 - [Profile Structure](https://github.com/Minenash/CustomHUD/wiki/Profile-Structure)
@@ -14,7 +18,7 @@
 - [Built-In Fonts](https://github.com/Minenash/CustomHUD/wiki/Fonts)
 
 ***
-
+-->
 **v1.2.3**
 - [Home](https://github.com/Minenash/CustomHUD/wiki/Home-(v1.2.3))
 - [General Structure](https://github.com/Minenash/CustomHUD/wiki/General-Structure-(v1.2.3))
