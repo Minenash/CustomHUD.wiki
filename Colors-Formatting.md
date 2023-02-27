@@ -1,4 +1,4 @@
-## The wiki has moved! New Page: https://customhud.dev/v2/references/colors.html
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/colors.html
 
 There's 2 ways to add color to your HUD: Minecraft/Bukkit color codes, and custom hex codes.
 
