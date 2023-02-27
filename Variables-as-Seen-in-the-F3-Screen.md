@@ -1,3 +1,5 @@
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/variables
+
 The F3 screen as of **1.18.2**
 <details>
 <summary><h3>Profile closest to F3 Screen</h3></summary>
