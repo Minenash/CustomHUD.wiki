@@ -1,3 +1,5 @@
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/variables
+
 (Sorry, will be sorted better later)
 
 | Variable         | Description                                     | Number Value     | Boolean Value        | Flags          |
