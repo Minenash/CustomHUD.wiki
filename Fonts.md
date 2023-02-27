@@ -1,4 +1,4 @@
-## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/theming.html
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/theming
 
 Minecraft has a few built-in fonts that I've slightly modified so that characters not in the font still worked
 
