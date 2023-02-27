@@ -1,4 +1,4 @@
-## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/stats.html
+## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/stats
 
 The stats variable allows you to get the value from a minecraft statistic.
 
