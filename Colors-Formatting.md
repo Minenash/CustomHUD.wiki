@@ -1,5 +1,3 @@
-## The wiki has moved!<br>New Page: https://customhud.dev/v2/references/colors
-
 There's 2 ways to add color to your HUD: Minecraft/Bukkit color codes, and custom hex codes.
 
 **Note:** `§r`/`&r` resets to the foreground color (white unless set by the [foreground flag](https://github.com/Minenash/CustomHUD/wiki/General-Structure)) unless their was a custom hex code on the line. If there is, it'll reset to the last custom hex code.
